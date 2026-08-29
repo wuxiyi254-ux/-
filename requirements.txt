@@ -1,0 +1,4 @@
+# 微信 AI 自动回复插件依赖
+# 注意：wxauto4 仅支持 Python 3.9 - 3.12（本项目的 .runtime 便携 Python 3.12 已装好）
+wxauto4==41.1.2
+openai>=3.0

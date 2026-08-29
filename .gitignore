@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# 虚拟环境 / 运行时
+.runtime/
+venv/
+env/
+
+# 构建产物
+build/
+dist/
+*.spec
+*.exe
+
+# 用户配置（含 API Key，请勿上传）
+config.json
+usage.json
+
+# 微信安装包（文件过大，不纳入版本管理）
+WeChat_4.1.8*.exe
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 系统
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 临时文件
+*.tmp
+*.log
+*.bak
